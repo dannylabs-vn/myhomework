@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>Dao Kiet Hong | Portfolio</title>
+    <link rel="stylesheet" type="text/css" href="style.css">
+    <style>
+        /* ===== SLIDER ===== */
+        .portfolio-slider {
+            width: 400px;
+            overflow: hidden;
+        }
+
+        .slider {
+            position: relative;
+            width: 100%;
+        }
+
+        .slides {
+            display: flex;
+            width: 400%;
+            transition: 0.5s;
+        }
+
+        .slides img {
+            width: 400px;
+            height: 300px;
+            object-fit: cover;
+        }
+
+        /* Ẩn radio */
+        input[type="radio"] {
+            display: none;
+        }
+
+        /* Điều khiển slide */
+        #slide1:checked ~ .slides {
+            margin-left: 0%;
+        }
+
+        #slide2:checked ~ .slides {
+            margin-left: -100%;
+        }
+
+        #slide3:checked ~ .slides {
+            margin-left: -200%;
+        }
+        #slide4:checked ~ .slides {
+            margin-left: -300%;
+        }
+
+        /* Navigation */
+        .navigation {
+            margin-top: 10px;
+        }
+
+        .navigation label {
+            width: 12px;
+            height: 12px;
+            border: 2px solid black;
+            border-radius: 50%;
+            margin-right: 5px;
+            cursor: pointer;
+            display: inline-block;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <h1><mark>Dao Kiet Hong - Portfolio Cá Nhân</mark></h1>
+    <h2><i>@THPT Lê Quý Đôn | TP. Hồ Chí Minh</i></h2>
+    <hr>
+
+    <h3><strong>Tôi là ai ?</strong></h3>
+    <hr>
+
+    <p>
+        Tôi - một cậu học sinh cấp 3 tràn đầy <span style="font-family: Georgia; font-size: 1rem; font-style: oblique; font-weight: 700; color: #5b378b; letter-spacing: -1px;">đam mê, giàu nghị lực</span> và luôn giữ vững tinh thần lạc quan</b>
+        và thật sự những phẩm chất ấy đã giúp tôi vượt qua thử thách và tận dụng tối đa mọi cơ hội
+        trong suốt hành trình học tập của mình.
+    </p>
+
+    <h3 id = "hihi">Một số thành tựu tôi đã đạt được trong quá trình học tập:</h3>
+    <div style="border: 2px solid #30839f; border-radius: 10px;
+    height: auto; width: 360px;
+    margin: 25px auto 25px 100px; padding: 20px 30px;">
+    <ul>
+        <li>Điểm Thi IELTS: 7.0</li>
+        <li>Điểm Trung Bình Lớp 10: 9.1</li>
+        <li>Điểm Trung Bình Lớp 11: 9.3</li>
+    </ul>
+    </div>
+    <p>
+        Tuy nhiên... những điều đó vẫn chưa thể khắc họa trọn vẹn con người tôi,
+        một học sinh thực sự đam mê công nghệ đổi mới và việc phát triển những sản phẩm sáng tạo,
+        không chỉ đạt được các giải thưởng mà còn giải quyết hiệu quả những vấn đề thực tiễn trong cuộc sống.
+    </p>
+
+    <hr>
+
+    <h3>Hoạt Động Ngoại Khóa</h3>
+    <hr>
+
+    <table border="2">
+        <tr>
+            <th>Tên giải thưởng</th>
+            <th>Địa điểm</th>
+            <th>Giải</th>
+            <th>Năm</th>
+        </tr>
+
+        <tr>
+            <td><a href="https://jeuparlefrancais.org/" target="_blank">JPF Hackathon - Global Round</a></td>
+            <td>Bucharest, Romania</td>
+            <td>Khuyến Khích</td>
+            <td>Tháng Chín, 2025</td>
+        </tr>
+
+        <tr>
+            <td><a href="https://1.org.vn/doituyenththcm31" target="_blank">Tin Học Trẻ - Vòng Thành Phố</a></td>
+            <td>HCMUT, ĐHQG. Hồ Chí Minh</td>
+            <td>Giải Ba</td>
+            <td>Tháng Năm, 2025</td>
+        </tr>
+
+        <tr>
+            <td><a href="https://www.facebook.com/profile.php?id=61554752506168" target="_blank">Chủ tịch CLB Khoa Học - Công Nghệ</a></td>
+            <td>THPT Lê Quý Đôn, HCM</td>
+            <td>N/A</td>
+            <td>2023-2026</td>
+        </tr>
+
+        <tr>
+            <td>Tin Học Trẻ - Vòng miền Nam</td>
+            <td>Đại Học FPT, Công viên phần mềm Quang Trung, HCM</td>
+            <td>Khuyến Khích</td>
+            <td>Tháng Bảy, 2025</td>
+        </tr>
+    </table>
+
+    <br>
+
+    <p>
+        Tôi luôn hứng khởi khi được phát triển những giải pháp, tham gia các cuộc thi công nghệ
+        và xây dựng những dự án sáng tạo nhằm giải quyết các vấn đề thực tiễn.
+    </p>
+
+    <hr>
+
+    <h3 id ="sybau">Một số hình ảnh thành tích:</h3>
+
+    <section class="portfolio-slider">
+        <div class="slider">
+
+            <input type="radio" name="radio-btn" id="slide1" checked>
+            <input type="radio" name="radio-btn" id="slide2">
+            <input type="radio" name="radio-btn" id="slide3">
+            <input type="radio" name="radio-btn" id="slide4">
+
+            <div class="slides">
+                <img src="images/blabla.jpg" alt="Project 1">
+                <img src="images/blabla2.jpg" alt="Project 2">
+                <img src="images/blabla3.jpg" alt="Project 3">
+                <img src="images/blabla4.jpg" alt="Project 4">
+            </div>
+
+            <div class="navigation">
+                <label for="slide1"></label>
+                <label for="slide2"></label>
+                <label for="slide3"></label>
+                <label for="slide4"></label>
+            </div>
+
+        </div>
+    </section>
+    <hr>
+    <h2 id ="lmao">Sở thích của tôi</h2>
+    Ngoài thời gian dành cho việc học, nghiên cứu tôi còn có những sở thích riêng mình để có thể xả stress cũng như giải trí sau những giờ học
+    <div style="border: 2px solid #30839f; border-radius: 10px;
+    height: auto; width: 300px;
+    margin: 25px auto 25px 100px; padding: 10px 20px;">
+    <ul>
+        <li>Thể thao: Bóng đá, bóng rổ, cờ tướng,... 🏃🏾 </li>
+        <br>
+        <li>Nghe nhạc trong khi làm bài 🎶</li>
+        <br>
+        <li>Làm bánh, nấu đồ ăn Châu Âu như Mì Ý, Pizza, Ratatouille</li>
+    </ul>
+    </div>
+    <h3 id = "haha">Nhạc tôi thích</h3>
+    <video width="400" height="300" controls>
+    <source src="video/yt.mp4" type="audio/mp4">
+    
+
+
+</body>
+</html>
